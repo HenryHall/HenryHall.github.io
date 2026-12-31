@@ -8,6 +8,12 @@
     margin: 2px !important;
     padding: 0 !important;
     box-shadow: none !important;
+
+    /* MUI Grid gutters use gap, driven by these variables, rather than padding */
+    --Grid-columnSpacing: 0px !important;
+    --Grid-rowSpacing: 0px !important;
+    --Grid-parent-columnSpacing: 0px !important;
+    --Grid-parent-rowSpacing: 0px !important;
 }
 
 #main {
